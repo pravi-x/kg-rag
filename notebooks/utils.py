@@ -1,3 +1,4 @@
+# utils.py
 import os
 # The native 'ollama' Python client is used for local interactions
 import ollama # type: ignore
